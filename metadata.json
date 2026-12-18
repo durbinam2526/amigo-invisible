@@ -1,0 +1,6 @@
+{
+  "name": "Kronos Play",
+  "description": "PWA de videojuegos shooters y RPGs, juegos de mesa online con sorteo PS5, promociones de tienda por proximidad, simulacion de 15 minutos y cine con descargas gratuitas.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
